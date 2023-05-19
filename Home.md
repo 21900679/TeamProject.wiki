@@ -39,7 +39,7 @@
 
 <br/>
 
-## made by
+## Made by
 - 정지민 [JungJimin GITHUB LINK](https://github.com/21900679)
 - 정광진 [GwangjinJeong GITHUB LINK](https://github.com/GwangjinJeong1)
 
