@@ -3,7 +3,7 @@
  
 <div align="center"> 
 
-## ***MoneyFolio App***
+## ***MoneyFolio_App***
 
 </div>
 
