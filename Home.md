@@ -1,4 +1,4 @@
-#### 2023_01 OSS MiniProject
+### 2023_01 OSS MiniProject
 
 <p align="center"><img src="https://user-images.githubusercontent.com/127232362/236803763-d7a4a44d-aa7b-4365-a893-741131e109d7.jpg" height="300px" width="300px"></p>
 
@@ -35,13 +35,13 @@
 <br/>
 
 ## 3. 디자인
-- [UX](UX)
+- ### [UX](UX)
 
 <br/>
 
 ## Made by
-- 정지민 [JungJimin GITHUB LINK](https://github.com/21900679)
-- 정광진 [GwangjinJeong GITHUB LINK](https://github.com/GwangjinJeong1)
+- #### 정지민 [JungJimin GITHUB LINK](https://github.com/21900679)
+- #### 정광진 [GwangjinJeong GITHUB LINK](https://github.com/GwangjinJeong1)
 
 
 
