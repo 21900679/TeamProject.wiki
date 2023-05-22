@@ -13,11 +13,16 @@
 
 ## 목차
 
-## [Home](Home)
+### 0. [Home](Home)
 
 <br/>
 
-## 1. 기능
+### 1. Project 설명
+- ### [Project_주제_및_설명](Project_주제_및_설명)
+
+<br/>
+
+### 2. 기능
 
 - ### [서비스상세](서비스상세)
 - ### [개발환경_및_언어](개발환경_및_언어)
@@ -26,7 +31,7 @@
 
 <br/>
 
-## 2. 협업
+### 3. 협업
 - ### [개발일지](개발일지)
 
 - ### [협업_컨벤션](협업_컨벤션)
@@ -35,12 +40,12 @@
 
 <br/>
 
-## 3. 디자인
+### 4. 디자인
 - ### [UX](UX)
 
 <br/>
 
-## Made by
+### Made by
 - #### 정지민 [JungJimin GITHUB LINK](https://github.com/21900679)
 - #### 정광진 [GwangjinJeong GITHUB LINK](https://github.com/GwangjinJeong1)
 
