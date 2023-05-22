@@ -2,7 +2,7 @@
 
 <p align="center"><img src="https://github.com/21900679/TeamProject/blob/main/img/app.png" height="400px" width="400px"></p>
 
-# 💸 서비스 개요
+# 💸 서비스 기능
  - 수입/지출 내역 추가   
  - 수입/지출 내역 수정
  - 고정 수입/지출 내역 추가
